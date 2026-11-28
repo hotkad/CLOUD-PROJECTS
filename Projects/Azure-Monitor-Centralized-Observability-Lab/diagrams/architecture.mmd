@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph APP["Application monitoring"]
+        WEB["Azure App Service<br/>AzureWebApp1"]
+        AI["Application Insights<br/>Workspace-based"]
+        HTTP["App Service HTTP<br/>Diagnostic Logs"]
+        WEB --> AI
+        WEB --> HTTP
+    end
+
+    subgraph VM["Guest and infrastructure monitoring"]
+        WIN["Windows VM<br/>VM1"]
+        AMA["Azure Monitor Agent"]
+        DCR["DCR-VM1<br/>IIS + Windows Events"]
+        INS["VM Insights"]
+        WIN --> AMA --> DCR
+        WIN --> INS
+    end
+
+    subgraph NET["Network availability monitoring"]
+        LINUX["Linux VM<br/>Monitoring source"]
+        TARGET["VM1 public endpoint<br/>Sanitized / not recorded"]
+        MON["Availability / connectivity monitor"]
+        LINUX --> MON --> TARGET
+    end
+
+    subgraph LAW["Central monitoring and response"]
+        LA["Log Analytics workspace<br/>LogAnalytics1"]
+        METRIC["Linux VM<br/>Percentage CPU metric"]
+        ALERT["Metric alert<br/>Average > 80"]
+        AG["Action group<br/>AG1"]
+        EMAIL["Email receiver<br/>Sanitized placeholder"]
+        METRIC --> ALERT --> AG --> EMAIL
+    end
+
+    AI --> LA
+    HTTP --> LA
+    DCR --> LA
+    INS --> LA
+    MON --> LA
