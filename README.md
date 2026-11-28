@@ -12,6 +12,7 @@ A collection of practical cloud security, identity, infrastructure and security 
 | [Microsoft Sentinel — Hybrid SIEM](Projects/Microsoft-Sentinel-Hybrid-SIEM-Implementation) | Log Analytics, AMA/DCR, Windows/Linux telemetry, KQL, Azure Arc and WEF | Core cloud/Linux collection documented; hybrid collector ingestion remains in progress |
 | [Active Directory — Paris Branch Deployment](Projects/Active-Directory-Paris-Branch-Deployment) | AD DS, sites/subnets, domain controller promotion, FSMO, delegation, FGPP, GPO | GUI runbook and validation plan |
 | [Microsoft Foundry — AI Security Configuration](Projects/Microsoft-Foundry-AI-Security-Configuration-Lab) | AI workload security, RBAC, diagnostics, storage identity, content safety | In progress; ProjectX blocklist remains unresolved |
+| [Azure Storage Security Implementation](Projects/Azure-Storage-Security-Implementation) | GZRS, customer-managed keys, managed identities, lifecycle management, immutable retention, private endpoints, encryption scopes, object replication, network controls | Completed — assessment passed |
 
 ## Additional cloud and infrastructure projects
 
