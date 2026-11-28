@@ -6,6 +6,7 @@ A portfolio of practical cloud security, identity, infrastructure and security o
 
 ### Microsoft security engineering
 - [Microsoft Entra Global Secure Access — Zero Trust Network Access Lab](Projects/Microsoft-Entra-GSA-ZTNA-Lab)
+- [Microsoft Entra ID — Risk-Based and Location-Based Conditional Access](Projects/Microsoft-Entra-Conditional-Access-Risk-and-Location-Controls)
 - [Microsoft Defender for Cloud — Contoso Security Hardening Lab](Projects/Microsoft-Defender-for-Cloud-Contoso-Lab)
 - [Microsoft Defender XDR — Endpoint Detection, Investigation & Response Lab](Projects/Microsoft-Defender-XDR-Endpoint-Detection-Response-Lab)
 - [Microsoft Sentinel — Hybrid SIEM Implementation Lab](Projects/Microsoft-Sentinel-Hybrid-SIEM-Implementation)
