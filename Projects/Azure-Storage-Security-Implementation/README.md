@@ -189,6 +189,23 @@ Never publish storage account keys, SAS tokens, credentials, tenant/subscription
 - [Object replication for block blobs](https://learn.microsoft.com/azure/storage/blobs/object-replication-overview)
 - [Configure Azure Storage firewalls and virtual networks](https://learn.microsoft.com/azure/storage/common/storage-network-security)
 
+
+## 11. Supporting project documentation
+
+This project is organised into supporting engineering documents:
+
+- [Requirements and scope](docs/requirements-and-scope.md) — business context, acceptance criteria, constraints and service behaviours.
+- [Architecture diagram source](diagrams/architecture.mmd) — editable Mermaid architecture covering all three workstreams.
+- [Threat model](docs/threat-model.md) — assets, trust boundaries, STRIDE threats, mitigations and residual risk.
+- [Architecture decision records](docs/architecture-decisions.md) — rationale, alternatives and trade-offs for the key security decisions.
+- [Implementation runbook and CLI reference](docs/implementation-runbook.md) — prerequisites, ordered inspection and implementation guidance, validation commands and cleanup cautions.
+- [Validation and testing plan](docs/validation-and-testing.md) — test IDs, expected results and evidence requirements.
+- [Troubleshooting and remediation](docs/troubleshooting-and-remediation.md) — likely failure modes, diagnostic checks and corrective actions.
+- [Limitations and lessons learned](docs/limitations-and-lessons.md) — residual risk, production hardening and next steps.
+- [Evidence register](evidence/README.md) — actual screenshot checklist and sanitisation requirements.
+
+The supporting documents distinguish assessment completion from independent evidence of each individual test. The assessment pass is recorded; original screenshots and per-test outputs remain to be attached from the actual environment.
+
 ---
 
 **Outcome: Assessment completed and passed.** This is a standalone Azure Storage security project and is not part of the GSA implementation.
