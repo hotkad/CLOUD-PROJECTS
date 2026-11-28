@@ -1,0 +1,41 @@
+flowchart LR
+  subgraph T1["Task 1 — Application storage"]
+    MI["App1-ManagedId<br/>User-assigned identity"]
+    SA1["app1sa67786076<br/>GZRS"]
+    KV["Key Vault<br/>app1-key"]
+    IMG[("images — private blob container")]
+    FS[("share1 — Azure Files Cool")]
+    MI -->|"Blob Data Reader at container scope"| IMG
+    SA1 -->|"System-assigned identity for CMK"| KV
+    SA1 --- IMG
+    SA1 --- FS
+  end
+  subgraph T2["Task 2 — Backup, audit and private access"]
+    SA2["app2sa67786076 — LRS"]
+    BK[("backups — private")]
+    AU[("auditlogs — private")]
+    LM["Lifecycle: Archive after 90 days"]
+    WORM["Time-based retention: 3,650 days"]
+    VNET["VNET1 / Subnet1"]
+    PE["Blob private endpoint"]
+    DNS["privatelink.blob.core.windows.net"]
+    SA2 --- BK
+    SA2 --- AU
+    BK --> LM
+    AU --> WORM
+    VNET --> PE
+    PE -->|"Private IP path"| SA2
+    DNS -.-> PE
+  end
+  subgraph T3["Task 3 — Existing accounts"]
+    SRC["data67786076 — source"]
+    DST["replica67786076 — destination"]
+    ES["container4scope — infrastructure encryption"]
+    C4[("container4")]
+    C1[("container1 — source")]
+    C2[("container1 — destination")]
+    SRC --> ES --> C4
+    C1 -->|"Asynchronous object replication"| C2
+    SRC -.->|"Versioning + Change Feed"| C1
+    DST -.->|"Default deny; allow 131.107.4.18/32"| C2
+  end
