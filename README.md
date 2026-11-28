@@ -26,6 +26,8 @@ These are kept separate from the six standalone implementation projects above. T
 
 ## Documentation standard
 
+The repository-wide requirements are defined in [PROJECT-DOCUMENTATION-STANDARD.md](PROJECT-DOCUMENTATION-STANDARD.md). Use this standard when creating or updating every project. It defines the required content, evidence quality, validation status, security review expectations, and publishing quality gate.
+
 Each standalone project aims to include:
 1. Business problem and requirements.
 2. Architecture and trust boundaries.
