@@ -11,6 +11,9 @@ A portfolio of practical cloud security, identity, infrastructure and security o
 - [Microsoft Defender XDR — Endpoint Detection, Investigation & Response Lab](Projects/Microsoft-Defender-XDR-Endpoint-Detection-Response-Lab)
 - [Microsoft Sentinel — Hybrid SIEM Implementation Lab](Projects/Microsoft-Sentinel-Hybrid-SIEM-Implementation)
 
+### Azure monitoring and observability
+- [Azure Monitor — Centralized Observability and Alerting Lab](Projects/Azure-Monitor-Centralized-Observability-Lab) — workspace-based application monitoring, Log Analytics retention and ingestion controls, AMA/DCR guest telemetry, VM Insights, availability monitoring and metric alerting. Implementation status and evidence are explicitly tracked; the current DCR screenshot is an intermediate configuration view, not proof of completed deployment.
+
 ### Azure infrastructure and storage security
 - [Azure Storage Security Implementation](Projects/Azure-Storage-Security-Implementation) — completed and passed assessment covering GZRS resilience, customer-managed encryption, managed identity and container-scoped RBAC, Azure Files tiering, Blob lifecycle and immutable retention, private endpoints and DNS, encryption scopes, object replication and storage network restrictions.
 
