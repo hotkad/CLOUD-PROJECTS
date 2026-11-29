@@ -14,8 +14,9 @@ A portfolio of practical cloud security, identity, infrastructure and security o
 ### Azure monitoring and observability
 - [Azure Monitor — Centralized Observability and Alerting Lab](Projects/Azure-Monitor-Centralized-Observability-Lab) — workspace-based application monitoring, Log Analytics retention and ingestion controls, AMA/DCR guest telemetry, VM Insights, availability monitoring and metric alerting. Implementation status and evidence are explicitly tracked; the current DCR screenshot is an intermediate configuration view, not proof of completed deployment.
 
-### Azure infrastructure and storage security
+### Azure infrastructure and network security
 - [Azure Storage Security Implementation](Projects/Azure-Storage-Security-Implementation) — completed and passed assessment covering GZRS resilience, customer-managed encryption, managed identity and container-scoped RBAC, Azure Files tiering, Blob lifecycle and immutable retention, private endpoints and DNS, encryption scopes, object replication and storage network restrictions.
+- [Azure Network Security and Segmentation Lab](Projects/Azure-Network-Security-and-Segmentation-Lab) — Azure Firewall forced egress, UDRs, cross-region VNet peering, Azure Private DNS, ASG/NSG segmentation, implementation runbook, threat model, architecture decisions and validation plan. The cross-VNet ASG constraint and unverified deployment status are explicitly documented.
 
 ### Active Directory and identity infrastructure
 - [Active Directory Domain Services — Paris Branch Office Deployment](Projects/Active-Directory-Paris-Branch-Deployment) — GUI-based deployment of an additional domain controller, AD site/subnet topology, FSMO role transfer, delegated OU administration, password policy, Recycle Bin, and Group Policy hardening.
