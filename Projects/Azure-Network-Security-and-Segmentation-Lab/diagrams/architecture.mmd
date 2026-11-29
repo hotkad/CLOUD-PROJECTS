@@ -1,0 +1,38 @@
+flowchart TB
+  subgraph WE1["West Europe — VNet1"]
+    VM1["VM1"]
+    S11["Subnet1-1"]
+    RT["RT-Subnet1: 0.0.0.0/0 → Firewall"]
+    FW["Azure Firewall Standard<br/>Allow TCP/9000 to approved service<br/>Default deny otherwise"]
+    VM1 --> S11 --> RT --> FW
+    FWS["AzureFirewallSubnet"]
+    FWS --- FW
+  end
+  INTERNET["Public service<br/>131.107.3.210:9000/TCP"]
+  DENY["Other public destinations<br/>Denied"]
+  FW -->|Allowed| INTERNET
+  FW -.->|Denied| DENY
+
+  subgraph WE2["West Europe — VNet2"]
+    S21["Subnet2-1"]
+    VM2["VM2"]
+    VM3["VM3"]
+    S21 --> VM2
+    S21 --> VM3
+  end
+  subgraph NE["North Europe — VNet3"]
+    S31["Subnet3-1<br/>10.3.1.0/24"]
+    VM4["Future VM4 / App1"]
+    S31 --> VM4
+  end
+  WE2 <-->|Global VNet peering| NE
+
+  DNS["Private DNS zone: contoso.com<br/>vm2 A record → VM2 private IP"]
+  NE -.->|Link + auto-registration| DNS
+  WE2 -.->|Resolution-only link| DNS
+
+  ASG["ASG-SQL-Servers<br/>Intended members: VM2 + VM3"]
+  NSG["NSG on Subnet1-1<br/>Cross-VNet ASG reference unsupported"]
+  VM2 -.-> ASG
+  VM3 -.-> ASG
+  ASG -.->|Not a valid cross-VNet reference| NSG
