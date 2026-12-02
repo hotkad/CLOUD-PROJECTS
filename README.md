@@ -27,6 +27,8 @@ The repository is organised around independently documented projects. Each proje
 - [Microsoft Sentinel — Hybrid SIEM Implementation Lab](Projects/Microsoft-Sentinel-Hybrid-SIEM-Implementation) — Log Analytics, Sentinel data connectors, AMA/DCR, Windows and Linux telemetry, KQL validation, hybrid log-forwarding design, analytics and automation. Hybrid forwarding and some automation tasks remain explicitly identified as in progress or partially complete.
 - [Microsoft Foundry — AI Security Configuration Lab](Projects/Microsoft-Foundry-AI-Security-Configuration-Lab) — AI workload protection, Defender for Cloud controls, Foundry RBAC, diagnostic logging, Entra-authenticated storage connections and AI safety guardrails. The custom restricted-term blocklist requirement remains unverified and is documented as an outstanding issue.
 
+- [Microsoft Intune & Defender for Endpoint — Enterprise Endpoint Security Management](Projects/Microsoft-Intune-Endpoint-Security-Management) — documents Windows enrollment, Entra ID device groups and RBAC, Defender onboarding, Antivirus, ASR, Windows Firewall, BitLocker, compliance, Conditional Access integration, endpoint investigation and security validation.
+
 ### 2. Azure infrastructure, storage and network security
 
 - [Azure Storage Security Implementation](Projects/Azure-Storage-Security-Implementation) — completed and passed assessment covering GZRS resilience, customer-managed encryption, managed identity and container-scoped RBAC, Azure Files tiering, Blob lifecycle management and immutable retention, private endpoints and DNS, encryption scopes, object replication and storage network restrictions.
