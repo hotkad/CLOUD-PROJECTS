@@ -56,6 +56,10 @@ The following earlier hands-on exercises are retained separately from the more e
 - [AWS — Network Security](INTERNSHIP%20PROJECTS/legendary-aws-networks-security.pdf) — foundational AWS network security controls.
 - [AWS — Analytics with QuickSight](INTERNSHIP%20PROJECTS/legendary-aws-analytics-quicksight.pdf) — introductory analytics and visualisation using Amazon QuickSight.
 
+### Enterprise architecture integration
+
+- [Enterprise Azure Security Landing Zone — Terraform](Projects/Enterprise-Azure-Security-Landing-Zone) — an integration project that brings the repository's existing Entra ID, RBAC, managed identity, hub-spoke networking, NSG/firewall, Private Endpoint/DNS, Key Vault, Defender for Cloud, Azure Policy, Log Analytics and Sentinel work into one governed architecture. It reuses existing lab evidence and focuses new implementation on Terraform orchestration, integration testing, security validation, threat modelling, cost controls and documented gaps. Prior lab work is not represented as a new landing-zone deployment.
+
 ## Engineering approach
 
 Projects are documented, where applicable, using a consistent engineering structure:
